@@ -1,5 +1,5 @@
 # Ethereum start
-These is the guide of buying ether. It is based on my experience and not expert knowledge. Also, my focus here is not to understand technology and how it works, but rather to see and show how to use whatever infrastructure exists so far.
+This is a little start-guide for buying ether. It is based on my hands-on experience and not on expert knowledge (whatever that may mean). Also, my focus here is **not** to understand technology and how it works, but rather to see and show how to **use** whatever infrastructure exists so far.
 
 ## Choosing intermediary
 Fiat money can be exchanged/traded for digital currencies in many online exchanges. Other online exchanges do not accept fiat money at all, because that seemingly puts them into the category of financial institutions which are heavily regulated. I have checked these:
@@ -19,10 +19,12 @@ Once validated, you are free to deposit money. Depending on the exchange, you ca
 
 When you are there, you are able to participate in trading, issue orders, etc., pretty much like in stock market. Some exchanges ([CEX.io](https://cex.io/)) additionally offer 'direct buying deals' where you can just buy ETH or BTC for certain fixed price and the exchange takes care of all the hassle with issuing buying orders. Of course this option is more expensive, as exchange takes some commission.
 
-## Securing what you got
+## Securing what you've got
 
-This is a broad topic with a lot of resources on the net. The primary (in my understanding) thing is to transfer your money from the account on an exchange to your private wallet then bear all the consequences. 
+This is a broad topic with a lot of resources on the net. The primary (in my understanding) thing is to transfer your money from the account on an exchange to your private wallet then bear all the consequences. There are a few [options of Ethereum wallets](https://www.weusecoins.com/ethereum-wallet). Most of them are in more or less advanced betas, except maybe command-line clients. I personally chose [Ethereum Wallet/Mist Browser](https://github.com/ethereum/mist/releases), just for their 'official' status and self-educational purposes.
+
+Before transferring your money to private wallet, where you are basically on your own and a few wrong clicks may drain your account, it maybe a good idea to play a bit with the test-net before going real. Ethereum Wallet allows that (did not check any other wallet actually). The test-ether (or whatever that is) can be obtained from [ZeroGox Ethereum wei faucet](https://zerogox.com/ethereum/wei_faucet) or by mining test-net directly from the wallet (btw, I was not very successful with the latter optin..). 
 
 ## Gotchas
 
-Prices on different exchanges are different. E.g. Poloniex may have better price for ETH/BTC conversion than CEX.io, or any other exchange where you entered the cryptocurrencies world. Since it is fairly easy adn cheap to move the crypto between exchanges and accounts, it may make sense to check do trading on a few exchanges.
+Prices on different exchanges are different. E.g. [Poloniex](https://poloniex.com/) may have better price for ETH/BTC conversion than [CEX.io](https://cex.io/), or any other exchange where you entered the cryptocurrencies world. Since it is fairly easy and cheap to move your crypto between exchanges and accounts, it may make sense to do trading on a few exchanges.

@@ -1,5 +1,5 @@
 # Ethereum start
-This is a little start-guide for buying ether. It is based on my hands-on experience and not on expert knowledge (whatever that may mean). Also, my focus here is **not** to understand technology and how it works, but rather to see and show how to **use** whatever infrastructure exists so far.
+This is a little start-guide for buying ether. It is based on my hands-on experience and not on expert knowledge (whatever that may mean). Also, my focus here is not to understand technology and how it works, but rather to see and show how to use whatever infrastructure exists so far.
 
 ## Choosing an intermediary
 Fiat money can be exchanged/traded for digital currencies in many online exchanges. Other online exchanges do not accept fiat money at all, because that seemingly puts them into the category of financial institutions which are heavily regulated. I have checked these:
@@ -23,7 +23,7 @@ When you are there, you are able to participate in trading, issue orders, etc., 
 
 This is a broad topic with a lot of resources on the net. The primary (in my understanding) thing is to transfer your money from the account on an exchange to your private wallet then bear all the consequences. There are a few [options of Ethereum wallets](https://www.weusecoins.com/ethereum-wallet). Most of them are in more or less advanced betas, except maybe command-line clients. I personally chose [Ethereum Wallet/Mist Browser](https://github.com/ethereum/mist/releases), just for their 'official' status and self-educational purposes.
 
-Before transferring your money to private wallet, where you are basically on your own and a few wrong clicks may drain your account, it maybe a good idea to play a bit with the test-net before going real. Ethereum Wallet allows that (did not check any other wallet actually). The test-ether (or whatever that is) can be obtained from [ZeroGox Ethereum wei faucet](https://zerogox.com/ethereum/wei_faucet) or by mining test-net directly from the wallet (btw, I was not very successful with the latter optin..). 
+Before transferring your money to private wallet, where you are basically on your own and a few wrong clicks may drain your account, it maybe a good idea to play a bit with the test-net before going real. Ethereum Wallet allows that (did not check any other wallet actually). The test-ether (or whatever that is) can be obtained from [ZeroGox Ethereum wei faucet](https://zerogox.com/ethereum/wei_faucet) or by mining test-net directly from the wallet. 
 
 ## Gotchas
 

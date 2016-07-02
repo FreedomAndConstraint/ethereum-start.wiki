@@ -1,7 +1,7 @@
 # Ethereum start
 This is a little start-guide for buying ether. It is based on my hands-on experience and not on expert knowledge (whatever that may mean). Also, my focus here is **not** to understand technology and how it works, but rather to see and show how to **use** whatever infrastructure exists so far.
 
-## Choosing intermediary
+## Choosing an intermediary
 Fiat money can be exchanged/traded for digital currencies in many online exchanges. Other online exchanges do not accept fiat money at all, because that seemingly puts them into the category of financial institutions which are heavily regulated. I have checked these:
 
 1. [CEX.io](https://cex.io/) - ETH/fiat, BTC/fiat, etc:
